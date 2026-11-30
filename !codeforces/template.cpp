@@ -19,13 +19,13 @@ using vll = vector<ll>;
 #define debug(x)
 #endif
 
+
+
+
+
 // --- Solution for ONE Test Case ---
 void solve() {
-    // 1. Read testcase inputs
-
-    // 2. Solve logic
-
-    // 3. Print output with "\n" instead of endl
+    
 
 }
 
