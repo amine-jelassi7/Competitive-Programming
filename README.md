@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/amine-jelassi7/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2481-strictly-palindromic-number](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/2481-strictly-palindromic-number) |
 | [3846-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/3846-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3995-gcd-of-odd-and-even-sums](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4168-mirror-distance-of-an-integer](https://github.com/amine-jelassi7/LeetCode-Solutions/tree/master/4168-mirror-distance-of-an-integer) |
 | [4321-digit-frequency-score](https://github.com/amine-jelassi7/LeetCode-Solutions/tree/master/4321-digit-frequency-score) |
 ## Bit Manipulation
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/amine-jelassi7/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
+| [3995-gcd-of-odd-and-even-sums](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/3995-gcd-of-odd-and-even-sums) |
 ## Backtracking
 |  |
 | ------- |
