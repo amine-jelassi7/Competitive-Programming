@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/amine-jelassi7/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0507-perfect-number) |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
 | [2481-strictly-palindromic-number](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/2481-strictly-palindromic-number) |
 ## Graph Theory
 |  |
@@ -424,4 +426,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0561-array-partition) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/amine-jelassi7/Competitive-Programming/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
